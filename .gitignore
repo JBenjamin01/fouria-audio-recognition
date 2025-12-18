@@ -1,0 +1,17 @@
+*.o
+*.exe
+*.out
+build/
+cmake-build-*/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+
+# Archivos de audio grandes
+*.mp3
+./datos/muestras/*.wav
+
+# Archivos de resultados
+!README.md
