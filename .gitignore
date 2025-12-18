@@ -10,7 +10,6 @@ cmake-build-*/
 *.swp
 
 # Archivos de audio grandes
-*.mp3
 ./datos/muestras/*.wav
 
 # Archivos de resultados
